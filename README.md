@@ -66,25 +66,7 @@ Email Service
 
 Mailtrap API
 
-📁 Project Structure
-mern-advanced-auth
-│
-├── backend
-│   ├── controllers
-│   ├── routes
-│   ├── models
-│   ├── middleware
-│   └── utils
-│
-├── frontend
-│   ├── src
-│   │   ├── pages
-│   │   ├── components
-│   │   ├── store
-│   │   └── utils
-│
-├── package.json
-└── README.md
+
 ⚙️ Environment Variables
 
 Create a .env file in the root directory.
